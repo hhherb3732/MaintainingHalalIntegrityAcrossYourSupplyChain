@@ -1,0 +1,1910 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Operational guide to Halal ingredient sourcing, supply chain management, and post-certification compliance for JAKIM-certified companies">
+    <title>Halal Supply Chain Compliance Guide | HH Herb & Health</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        :root {
+            /* Core Colors */
+            --white: #FFFFFF;
+            --text-primary: #333333;
+            --text-secondary: #666666;
+            --text-light: #999999;
+            --border-light: #E5E7EB;
+            
+            /* Pastel Accents (use sparingly) */
+            --pastel-blue: #A8D8EA;
+            --pastel-purple: #C5B4E3;
+            --pastel-pink: #FFB3BA;
+            --pastel-green: #C1E1C1;
+            --pastel-yellow: #FFE5A3;
+            --pastel-coral: #FFCBA4;
+            --pastel-teal: #9ED9CC;
+            
+            /* Typography */
+            --font-primary: 'Inter', sans-serif;
+            --font-display: 'Playfair Display', serif;
+            
+            /* Shadows */
+            --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.05);
+            --shadow-md: 0 2px 10px rgba(0, 0, 0, 0.05);
+            --shadow-lg: 0 4px 15px rgba(0, 0, 0, 0.08);
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            font-family: var(--font-primary);
+            background: var(--white);
+            color: var(--text-primary);
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+        
+        /* Subtle background pattern */
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: 
+                radial-gradient(circle at 20% 80%, var(--pastel-blue) 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, var(--pastel-purple) 0%, transparent 50%);
+            opacity: 0.15;
+            z-index: -1;
+            pointer-events: none;
+        }
+        
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: var(--white);
+            border-bottom: 1px solid var(--border-light);
+            box-shadow: var(--shadow-sm);
+            z-index: 1000;
+            padding: 1rem 0;
+            transition: all 0.3s ease;
+        }
+        
+        nav.scrolled {
+            padding: 0.8rem 0;
+            box-shadow: var(--shadow-md);
+        }
+        
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+        
+        .nav-logo {
+            font-family: var(--font-display);
+            font-size: 1.5rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, var(--pastel-blue), var(--pastel-purple));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .nav-links {
+            display: flex;
+            gap: 0.5rem;
+            list-style: none;
+            flex-wrap: wrap;
+        }
+        
+        .nav-links a {
+            color: var(--text-secondary);
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 500;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            transition: all 0.3s ease;
+        }
+        
+        .nav-links a:hover {
+            background: rgba(168, 216, 234, 0.15);
+            color: var(--text-primary);
+        }
+        
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, rgba(168, 216, 234, 0.2) 0%, rgba(197, 180, 227, 0.2) 100%);
+            padding: 6rem 0 4rem;
+            text-align: center;
+            margin-top: 60px;
+        }
+        
+        .hero h1 {
+            font-family: var(--font-display);
+            font-size: clamp(2rem, 4vw, 3rem);
+            font-weight: 700;
+            color: var(--text-primary);
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            color: var(--text-secondary);
+            margin-bottom: 2.5rem;
+            font-weight: 400;
+        }
+        
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin: 2.5rem 0;
+        }
+        
+        .stat-card {
+            background: var(--white);
+            padding: 2rem 1.5rem;
+            border-radius: 12px;
+            box-shadow: var(--shadow-md);
+            border: 1px solid var(--border-light);
+            transition: all 0.3s ease;
+        }
+        
+        .stat-card:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-lg);
+        }
+        
+        .stat-card:nth-child(1) { border-top: 3px solid var(--pastel-blue); }
+        .stat-card:nth-child(2) { border-top: 3px solid var(--pastel-purple); }
+        .stat-card:nth-child(3) { border-top: 3px solid var(--pastel-teal); }
+        .stat-card:nth-child(4) { border-top: 3px solid var(--pastel-coral); }
+        
+        .stat-number {
+            font-size: 2.2rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            margin-bottom: 0.5rem;
+        }
+        
+        .stat-label {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--pastel-coral), var(--pastel-yellow));
+            color: var(--text-primary);
+            padding: 1rem 2.5rem;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            box-shadow: var(--shadow-md);
+            margin-top: 1rem;
+        }
+        
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-lg);
+        }
+        
+        /* Sections */
+        section {
+            padding: 4rem 0;
+            background: var(--white);
+        }
+        
+        section:nth-child(even) {
+            background: rgba(245, 245, 245, 0.3);
+        }
+        
+        .section-title {
+            font-family: var(--font-display);
+            font-size: 2.2rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, var(--pastel-blue), var(--pastel-purple));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 0.8rem;
+            text-align: center;
+        }
+        
+        .section-subtitle {
+            font-size: 1.1rem;
+            color: var(--text-secondary);
+            text-align: center;
+            margin-bottom: 3rem;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        /* Content Cards */
+        .content-card {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: 10px;
+            margin-bottom: 1.5rem;
+            box-shadow: var(--shadow-sm);
+            border: 1px solid var(--border-light);
+            transition: all 0.3s ease;
+        }
+        
+        .content-card:hover {
+            box-shadow: var(--shadow-md);
+            transform: translateY(-2px);
+        }
+        
+        .content-card h3 {
+            font-size: 1.4rem;
+            font-weight: 600;
+            color: var(--text-primary);
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid var(--pastel-blue);
+        }
+        
+        .content-card p {
+            color: var(--text-primary);
+            line-height: 1.8;
+            margin-bottom: 1rem;
+        }
+        
+        .content-card ul {
+            list-style: none;
+            margin: 1rem 0;
+        }
+        
+        .content-card li {
+            padding: 0.8rem 0 0.8rem 2rem;
+            position: relative;
+            line-height: 1.7;
+            border-bottom: 1px solid var(--border-light);
+        }
+        
+        .content-card li:last-child {
+            border-bottom: none;
+        }
+        
+        .content-card li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            width: 20px;
+            height: 20px;
+            background: var(--pastel-green);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-primary);
+            font-weight: 600;
+            font-size: 0.8rem;
+        }
+        
+        /* Highlight Box */
+        .highlight-box {
+            background: rgba(255, 229, 163, 0.2);
+            padding: 1.5rem;
+            border-radius: 10px;
+            margin: 1.5rem 0;
+            border-left: 4px solid var(--pastel-yellow);
+            border: 1px solid rgba(255, 229, 163, 0.5);
+        }
+        
+        .highlight-box h4 {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: var(--text-primary);
+            margin-bottom: 0.8rem;
+        }
+        
+        .warning-box {
+            background: rgba(255, 179, 186, 0.15);
+            border-left: 4px solid var(--pastel-pink);
+            border: 1px solid rgba(255, 179, 186, 0.4);
+        }
+        
+        /* Role Cards Grid */
+        .role-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+        
+        .role-card {
+            background: var(--white);
+            padding: 1.5rem;
+            border-radius: 10px;
+            box-shadow: var(--shadow-sm);
+            border: 1px solid var(--border-light);
+            transition: all 0.3s ease;
+        }
+        
+        .role-card:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-md);
+        }
+        
+        .role-card:nth-child(1) { border-top: 3px solid var(--pastel-blue); }
+        .role-card:nth-child(2) { border-top: 3px solid var(--pastel-purple); }
+        .role-card:nth-child(3) { border-top: 3px solid var(--pastel-green); }
+        .role-card:nth-child(4) { border-top: 3px solid var(--pastel-coral); }
+        
+        .role-card h4 {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--text-primary);
+            margin-bottom: 1rem;
+        }
+        
+        .role-card ul {
+            list-style: none;
+        }
+        
+        .role-card li {
+            padding: 0.5rem 0;
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+            line-height: 1.6;
+        }
+        
+        .role-card li:before {
+            content: "•";
+            color: var(--text-light);
+            font-weight: bold;
+            display: inline-block;
+            width: 1em;
+            margin-left: -1em;
+        }
+        
+        /* Collapsible Sections */
+        .collapsible-section {
+            background: var(--white);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            border: 1px solid var(--border-light);
+            margin-bottom: 1.5rem;
+            transition: all 0.3s ease;
+        }
+        
+        .collapsible-section:hover {
+            box-shadow: var(--shadow-lg);
+        }
+        
+        .collapsible-header {
+            padding: 1.5rem;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: all 0.3s ease;
+            background: rgba(168, 216, 234, 0.1);
+        }
+        
+        .collapsible-section:nth-child(even) .collapsible-header {
+            background: rgba(197, 180, 227, 0.1);
+        }
+        
+        .collapsible-header:hover {
+            background: rgba(168, 216, 234, 0.2);
+        }
+        
+        .collapsible-title {
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: var(--text-primary);
+        }
+        
+        .collapsible-toggle {
+            font-size: 1.5rem;
+            color: var(--text-secondary);
+            font-weight: 300;
+            transition: transform 0.3s ease;
+        }
+        
+        .collapsible-content {
+            padding: 2rem;
+            display: none;
+            background: var(--white);
+        }
+        
+        .collapsible-content.active {
+            display: block;
+            animation: fadeIn 0.3s ease;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        
+        /* Tables */
+        .data-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 2rem 0;
+            background: var(--white);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            border: 1px solid var(--border-light);
+        }
+        
+        .data-table thead {
+            background: linear-gradient(135deg, rgba(168, 216, 234, 0.2), rgba(197, 180, 227, 0.2));
+        }
+        
+        .data-table th {
+            padding: 1rem;
+            text-align: left;
+            color: var(--text-primary);
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+        
+        .data-table td {
+            padding: 1rem;
+            border-bottom: 1px solid var(--border-light);
+            color: var(--text-primary);
+            font-size: 0.95rem;
+        }
+        
+        .data-table tbody tr:hover {
+            background: rgba(245, 245, 245, 0.5);
+        }
+        
+        .data-table tbody tr:last-child td {
+            border-bottom: none;
+        }
+        
+        /* Timeline */
+        .timeline-wrapper {
+            margin: 2.5rem 0;
+            padding: 2.5rem;
+            background: var(--white);
+            border-radius: 10px;
+            box-shadow: var(--shadow-md);
+            border: 1px solid var(--border-light);
+        }
+        
+        .timeline-step {
+            margin: 1.5rem 0;
+        }
+        
+        .timeline-step h4 {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--text-primary);
+            margin-bottom: 0.5rem;
+        }
+        
+        .timeline-step p {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+            line-height: 1.7;
+        }
+        
+        /* Action Grid */
+        .action-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+        
+        .action-card {
+            background: var(--white);
+            padding: 1.5rem;
+            border-radius: 10px;
+            box-shadow: var(--shadow-sm);
+            border: 1px solid var(--border-light);
+            border-left: 4px solid var(--pastel-green);
+            transition: all 0.3s ease;
+        }
+        
+        .action-card:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-md);
+        }
+        
+        .action-card h4 {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--text-primary);
+            margin-bottom: 1rem;
+        }
+        
+        .action-card ol {
+            padding-left: 1.2rem;
+        }
+        
+        .action-card li {
+            margin: 0.6rem 0;
+            line-height: 1.6;
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+        }
+        
+        /* Resource Grid */
+        .resource-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 1rem;
+            margin: 2rem 0;
+        }
+        
+        .resource-item {
+            background: var(--white);
+            padding: 1rem;
+            border-radius: 8px;
+            border: 1px solid var(--border-light);
+            text-align: center;
+            transition: all 0.3s ease;
+            box-shadow: var(--shadow-sm);
+        }
+        
+        .resource-item:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-md);
+        }
+        
+        .resource-item a {
+            color: var(--text-primary);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.95rem;
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+            
+            .hero p {
+                font-size: 1rem;
+            }
+            
+            .section-title {
+                font-size: 1.8rem;
+            }
+            
+            .nav-links {
+                justify-content: center;
+                width: 100%;
+            }
+            
+            .stats-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .role-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .action-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .data-table {
+                font-size: 0.85rem;
+            }
+            
+            .data-table th,
+            .data-table td {
+                padding: 0.7rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">Halal Compliance Guide</div>
+            <ul class="nav-links">
+                <li><a href="#foundation">Foundation</a></li>
+                <li><a href="#sourcing">Sourcing</a></li>
+                <li><a href="#logistics">Logistics</a></li>
+                <li><a href="#compliance">Compliance</a></li>
+                <li><a href="#action-plan">Action Plan</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>Maintaining Halal Integrity Across Your Supply Chain</h1>
+            <p>Operational Framework for Ingredient Sourcing, Logistics & Ongoing JAKIM Compliance</p>
+            
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number">4 Members</div>
+                    <div class="stat-label">Minimum IHC Team Size</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">MS 2400</div>
+                    <div class="stat-label">Halal Logistics Standard</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">2 Years</div>
+                    <div class="stat-label">Certificate Validity</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">6 Standards</div>
+                    <div class="stat-label">Supply Chain Requirements</div>
+                </div>
+            </div>
+            
+            <a href="https://docs.google.com/document/d/18OAQSyeN63gLVUcbHJaek_wj7vyaDRVF8nlgUSjWpYo/edit?usp=sharing" target="_blank" rel="noopener noreferrer" class="cta-button">📄 Access Full Documentation</a>
+        </div>
+    </section>
+
+    <!-- Section 1: Why This Matters -->
+    <section>
+        <div class="container">
+            <h2 class="section-title">Why This Matters - The Halalan Toyyiban Principle</h2>
+            <p class="section-subtitle">Understanding the strategic importance of supply chain compliance</p>
+            
+            <div class="content-card">
+                <h3>The Global Standard for Halal Integrity</h3>
+                <p>JAKIM certification is globally recognized as a benchmark for Halal integrity, serving as a powerful passport to the vast global Halal market. The Halal Malaysia logo signifies more than religious compliance—it represents quality, safety, and ethical production practices.</p>
+                
+                <div class="highlight-box">
+                    <h4>🎯 Halalan Toyyiban = Lawful + Wholesome</h4>
+                    <p><strong>Halalan:</strong> Permissible according to Islamic law<br>
+                    <strong>Toyyiban:</strong> Pure, wholesome, safe, and of high quality</p>
+                    <p>This dual assurance appeals to Muslim consumers seeking religious compliance AND non-Muslims who prioritize product purity and safety.</p>
+                </div>
+                
+                <h3 style="margin-top: 2rem;">What This Guide Covers</h3>
+                <ul>
+                    <li>Internal governance structure (Internal Halal Committee)</li>
+                    <li>Risk-based approach to identifying Halal Critical Points</li>
+                    <li>Ingredient sourcing and supplier verification protocols</li>
+                    <li>Packaging material compliance requirements</li>
+                    <li>Halal logistics and warehousing standards (MS 2400)</li>
+                    <li>Ongoing compliance obligations and certificate renewal</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: Foundation -->
+    <section id="foundation">
+        <div class="container">
+            <h2 class="section-title">The Halal Assurance System (HAS) Foundation</h2>
+            <p class="section-subtitle">Building the operational engine for continuous compliance</p>
+            
+            <div class="content-card">
+                <h3>What is the Halal Assurance System?</h3>
+                <p>The HAS is JAKIM's mandatory internal governance framework that transforms Halal compliance from a passive checklist into an active, integrated management system. It's the operational engine that ensures Halal integrity is embedded into daily operations.</p>
+                
+                <h3 style="margin-top: 2rem;">Three Core Pillars</h3>
+                <div class="role-grid" style="margin-top: 1rem;">
+                    <div class="role-card">
+                        <h4>1. Internal Halal Committee (IHC)</h4>
+                        <p style="color: var(--text-secondary);">The governance team responsible for developing, implementing, and maintaining the HAS. Minimum 4 members with defined roles.</p>
+                    </div>
+                    <div class="role-card">
+                        <h4>2. Halal Critical Points (HCPs)</h4>
+                        <p style="color: var(--text-secondary);">Risk-based identification of stages where Halal contamination could occur, with defined control measures for each point.</p>
+                    </div>
+                    <div class="role-card">
+                        <h4>3. Documentation & Traceability</h4>
+                        <p style="color: var(--text-secondary);">Comprehensive record-keeping system enabling full ingredient traceability from source to finished product.</p>
+                    </div>
+                </div>
+                
+                <div class="warning-box" style="margin-top: 2rem;">
+                    <h4>⚠️ Critical Success Factor</h4>
+                    <p>JAKIM audits verify actual practice, not just documentation. A "paper-only" HAS will fail inspection. The system must be genuinely implemented and understood by all staff.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: IHC Structure -->
+    <section>
+        <div class="container">
+            <h2 class="section-title">Internal Halal Committee (IHC) - Roles & Responsibilities</h2>
+            <p class="section-subtitle">The mandatory 4-member governance team structure</p>
+            
+            <div class="role-grid">
+                <div class="role-card">
+                    <h4>Chairman (Senior Management)</h4>
+                    <ul>
+                        <li>Obtain top management commitment</li>
+                        <li>Lead and chair IHC meetings</li>
+                        <li>Endorse Halal policy and key documents</li>
+                        <li>Approve all material, supplier, and process changes</li>
+                    </ul>
+                </div>
+                
+                <div class="role-card">
+                    <h4>Halal Executive (Coordinator)</h4>
+                    <ul>
+                        <li>Primary liaison with JAKIM</li>
+                        <li>Manage certification applications & renewals</li>
+                        <li>Coordinate all HAS activities</li>
+                        <li>Facilitate internal and external audits</li>
+                        <li><strong>Must be Muslim Malaysian citizen</strong></li>
+                    </ul>
+                </div>
+                
+                <div class="role-card">
+                    <h4>Procurement Lead</h4>
+                    <ul>
+                        <li>Ensure all materials from approved Halal suppliers</li>
+                        <li>Maintain master list of approved materials</li>
+                        <li>Conduct supplier audits as necessary</li>
+                        <li>Verify Halal status of incoming materials</li>
+                    </ul>
+                </div>
+                
+                <div class="role-card">
+                    <h4>Production Lead</h4>
+                    <ul>
+                        <li>Ensure production complies with Halal SOPs</li>
+                        <li>Oversee segregation and contamination prevention</li>
+                        <li>Ensure plant hygiene and equipment cleanliness</li>
+                        <li>Train production staff on Halal procedures</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="content-card" style="margin-top: 2rem;">
+                <h3>Key IHC Responsibilities</h3>
+                <ul>
+                    <li>Develop and maintain the Halal Assurance System (HAS) manual</li>
+                    <li>Meet at least twice yearly (document all minutes with action items)</li>
+                    <li>Conduct internal Halal audits (minimum annually)</li>
+                    <li>Approve all new raw materials and suppliers before use</li>
+                    <li>Provide Halal awareness training (all new staff within 3 months)</li>
+                    <li>Provide Halal competency training (IHC members every 3 years)</li>
+                    <li>Manage product recalls if Halal non-conformance occurs</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: HCPs -->
+    <section>
+        <div class="container">
+            <h2 class="section-title">Identifying Halal Critical Control Points (HCPs)</h2>
+            <p class="section-subtitle">Risk-based approach to managing contamination threats</p>
+            
+            <div class="content-card">
+                <h3>What is a Halal Critical Point (HCP)?</h3>
+                <p>An HCP is any stage in your value chain where a failure to maintain control could lead to contamination (najis) or loss of Halal status. This proactive, risk-based approach is similar to HACCP in food safety.</p>
+                
+                <h3 style="margin-top: 2rem;">The HCP Identification Process</h3>
+                <div class="timeline-wrapper" style="margin-top: 1.5rem;">
+                    <div class="timeline-step">
+                        <h4>Step 1: Create Detailed Process Flowcharts</h4>
+                        <p>Map every operational step from raw material receiving → storage → processing → packaging → distribution. Include all inputs (ingredients, equipment, personnel).</p>
+                    </div>
+                    
+                    <div class="timeline-step">
+                        <h4>Step 2: Conduct On-Site Verification</h4>
+                        <p>IHC performs physical walk-throughs to verify flowcharts match actual operations. Document any discrepancies.</p>
+                    </div>
+                    
+                    <div class="timeline-step">
+                        <h4>Step 3: Systematically Identify Halal Threats</h4>
+                        <p>At each process stage, ask: "What could cause Haram contamination or Halal status loss here?" Examples: ingredient mix-up, shared equipment with non-Halal products, improper storage.</p>
+                    </div>
+                    
+                    <div class="timeline-step">
+                        <h4>Step 4: Designate HCPs and Define Controls</h4>
+                        <p>For each identified threat, designate it as an HCP and define: (1) Control measures, (2) Monitoring procedures, (3) Corrective actions if deviation occurs.</p>
+                    </div>
+                    
+                    <div class="timeline-step">
+                        <h4>Step 5: Document and Train Staff</h4>
+                        <p>Create HCP documentation in HAS manual. Train all relevant personnel on HCP locations and control procedures.</p>
+                    </div>
+                </div>
+                
+                <h3 style="margin-top: 2rem;">Common HCP Examples</h3>
+                <ul>
+                    <li><strong>Raw Material Receiving:</strong> Risk of accepting non-Halal ingredients or expired certificates</li>
+                    <li><strong>Shared Equipment Use:</strong> Risk of cross-contamination if equipment previously used for non-Halal products</li>
+                    <li><strong>Storage Areas:</strong> Risk of commingling Halal and non-Halal materials in shared warehouse</li>
+                    <li><strong>Packaging Line Changeovers:</strong> Risk of incorrect labels or packaging material mix-ups</li>
+                    <li><strong>Cleaning Procedures:</strong> Risk of using non-Halal cleaning agents or inadequate sertu protocol</li>
+                </ul>
+                
+                <div class="highlight-box" style="margin-top: 1.5rem;">
+                    <h4>📋 Sertu (Ritual Cleansing) Protocol</h4>
+                    <p><strong>When Required:</strong> If equipment or surfaces are contaminated with najis mughallazah (severe impurities from pigs or dogs)</p>
+                    <p><strong>Procedure:</strong> 7-step washing process:</p>
+                    <ul style="margin-top: 0.5rem;">
+                        <li>1 wash with water mixed with soil/earth</li>
+                        <li>6 washes with clean, flowing water</li>
+                    </ul>
+                    <p style="margin-top: 0.5rem;"><em>The IHC must have a documented sertu SOP and trained personnel to perform it.</em></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5: Ingredient Classification -->
+    <section id="sourcing">
+        <div class="container">
+            <h2 class="section-title">Ingredient Sourcing - Halal vs. Haram Classification</h2>
+            <p class="section-subtitle">Definitive reference guide for health & cosmetic products</p>
+            
+            <div class="content-card">
+                <h3>❌ Prohibited (Haram) Ingredients</h3>
+                <p><strong>These must NEVER be used in Halal-certified products:</strong></p>
+                <ul>
+                    <li><strong>Pork derivatives:</strong> Gelatin, collagen, fat, glycerin, stearic acid from pork</li>
+                    <li><strong>Dogs and carnivorous animals:</strong> Any derivatives</li>
+                    <li><strong>Non-Zabihah animals:</strong> Ingredients from animals not slaughtered according to Islamic law</li>
+                    <li><strong>Blood and derivatives:</strong> Including blood plasma</li>
+                    <li><strong>Human-derived materials:</strong> Placenta, stem cells, tissues</li>
+                    <li><strong>Carmine (CI 75470):</strong> Red colorant from crushed insects</li>
+                    <li><strong>Khamr alcohol:</strong> Ethanol derived from intoxicating fermentation (wine, beer industry)</li>
+                </ul>
+            </div>
+            
+            <div class="content-card">
+                <h3>✅ Permissible (Halal) Ingredients</h3>
+                <p><strong>Generally acceptable with proper verification:</strong></p>
+                <ul>
+                    <li><strong>Plant-derived:</strong> Botanical extracts, plant oils, vegetable glycerin (if not processed with Haram substances)</li>
+                    <li><strong>Synthetic:</strong> Chemically synthesized vitamins, retinol, peptides</li>
+                    <li><strong>Mineral:</strong> Zinc oxide, titanium dioxide, mica</li>
+                    <li><strong>Marine:</strong> Algae extracts, marine collagen (from fish with scales)</li>
+                    <li><strong>Synthetic ethanol:</strong> Produced via petrochemical synthesis (permissible for cosmetics)</li>
+                    <li><strong>Fatty alcohols:</strong> Cetyl alcohol, stearyl alcohol (chemically different from intoxicating alcohol)</li>
+                </ul>
+            </div>
+            
+            <div class="content-card">
+                <h3>⚠️ Conditional Ingredients (Require Verification)</h3>
+                <p><strong>Permissible ONLY if specific conditions are met:</strong></p>
+                
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Ingredient</th>
+                            <th>Potential Sources</th>
+                            <th>Halal Conditions</th>
+                            <th>Verification Required</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Glycerin</strong></td>
+                            <td>Animal (pork, bovine), Plant (soy, palm), Synthetic</td>
+                            <td>Permissible if plant-derived, synthetic, or from Halal-slaughtered animal</td>
+                            <td>Supplier declaration of origin OR Halal certificate</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Collagen</strong></td>
+                            <td>Animal (pork, bovine, marine)</td>
+                            <td>Permissible if marine or from Halal-slaughtered animal</td>
+                            <td>Halal certificate for source material</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Stearic Acid</strong></td>
+                            <td>Animal (pork, bovine), Plant (palm)</td>
+                            <td>Permissible if plant-derived or from Halal-slaughtered animal</td>
+                            <td>Supplier declaration OR Halal certificate</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Ethanol</strong></td>
+                            <td>Fermentation (khamr/non-khamr), Synthetic</td>
+                            <td>Permissible if synthetic or non-khamr fermentation</td>
+                            <td>Manufacturing process documentation</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Retinol</strong></td>
+                            <td>Synthetic, Animal (liver)</td>
+                            <td>Permissible if synthetic or from Halal animal</td>
+                            <td>Source verification (synthetic preferred)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Lanolin</strong></td>
+                            <td>Animal (sheep's wool)</td>
+                            <td>Permissible if from Halal-slaughtered sheep</td>
+                            <td>Source and processing verification</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            
+            <div class="highlight-box">
+                <h4>🔬 Laboratory Testing Options</h4>
+                <p>JAKIM may require laboratory analysis to verify Halal status:</p>
+                <ul>
+                    <li><strong>Porcine DNA Detection:</strong> Real-time PCR testing to screen for pig-derived DNA traces</li>
+                    <li><strong>Ethanol Detection:</strong> Quantify alcohol content and help verify permissible source</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 6: Supplier Due Diligence -->
+    <section>
+        <div class="container">
+            <h2 class="section-title">Supplier Due Diligence - The Two-Path System</h2>
+            <p class="section-subtitle">JAKIM's risk-based verification framework</p>
+            
+            <div class="content-card">
+                <h3>Understanding JAKIM's Approach</h3>
+                <p>JAKIM creates a "fast lane" for certified suppliers (low compliance burden) and a "slow lane" for non-certified suppliers (very high burden of proof). This structure incentivizes companies to pressure their entire supply chain towards formal Halal certification.</p>
+            </div>
+            
+            <div class="collapsible-section">
+                <div class="collapsible-header" onclick="toggleSection(this)">
+                    <h3 class="collapsible-title">Path 1: Certified Suppliers (Fast Lane - Low Burden)</h3>
+                    <span class="collapsible-toggle">+</span>
+                </div>
+                <div class="collapsible-content">
+                    <h4>Requirements for Certified Suppliers</h4>
+                    <ul>
+                        <li>Source ingredients from suppliers certified by JAKIM or a JAKIM-recognized Foreign Halal Certification Body (FHCB)</li>
+                        <li>Obtain and maintain valid, unexpired copies of supplier Halal certificates</li>
+                        <li>Verify certificate scope explicitly covers the specific ingredient being purchased</li>
+                        <li>Implement digital tracking system with automated 6-month expiry alerts</li>
+                        <li>Re-verify certificates before each renewal</li>
+                    </ul>
+                    
+                    <div class="highlight-box" style="margin-top: 1.5rem;">
+                        <h4>✅ Best Practice: Certificate Management System</h4>
+                        <p><strong>Implement a digital tracking database that includes:</strong></p>
+                        <ul>
+                            <li>Supplier name and certification body</li>
+                            <li>Certificate number and expiry date</li>
+                            <li>Certified products/ingredients covered</li>
+                            <li>Automated email alerts 6 months before expiry</li>
+                            <li>Digital copies of all certificates (PDF storage)</li>
+                        </ul>
+                    </div>
+                    
+                    <h4 style="margin-top: 2rem;">Verification Checklist</h4>
+                    <ol style="padding-left: 1.5rem;">
+                        <li>Obtain certificate from supplier</li>
+                        <li>Verify certification body is on JAKIM's recognized list</li>
+                        <li>Check certificate expiry date (must be current)</li>
+                        <li>Confirm ingredient name on certificate matches purchase order</li>
+                        <li>File certificate in Halal File with supplier contract</li>
+                        <li>Set calendar reminder for re-verification before expiry</li>
+                    </ol>
+                </div>
+            </div>
+            
+            <div class="collapsible-section">
+                <div class="collapsible-header" onclick="toggleSection(this)">
+                    <h3 class="collapsible-title">Path 2: Non-Certified Suppliers (Slow Lane - High Burden)</h3>
+                    <span class="collapsible-toggle">+</span>
+                </div>
+                <div class="collapsible-content">
+                    <div class="warning-box">
+                        <h4>⚠️ High Documentation Burden</h4>
+                        <p>Using non-certified ingredients is permissible BUT places the entire burden of proof on HH Herb & Health. Even "inherently Halal" plant ingredients carry risks (processing with alcohol solvents, animal-derived processing aids, contamination during storage).</p>
+                    </div>
+                    
+                    <h4 style="margin-top: 1.5rem;">Required Comprehensive Dossier</h4>
+                    <p>For EVERY non-certified raw material, compile and submit to JAKIM:</p>
+                    
+                    <ul>
+                        <li><strong>Detailed Composition:</strong> Complete technical specification sheet breaking down all components</li>
+                        <li><strong>Manufacturing Flow Chart:</strong> Step-by-step diagram of entire production process</li>
+                        <li><strong>Source Declaration:</strong> Formal statement clarifying origin of all materials (plant species, geographical origin, processing aids used)</li>
+                        <li><strong>Halal Suitability Statement:</strong> Supplier declaration confirming:
+                            <ul style="margin-left: 1.5rem; margin-top: 0.5rem;">
+                                <li>Material is free from Haram/najis contaminants</li>
+                                <li>Measures taken to prevent cross-contamination during production</li>
+                                <li>No alcohol (or only permissible alcohol) used in processing</li>
+                                <li>Storage and handling prevent Halal integrity loss</li>
+                            </ul>
+                        </li>
+                        <li><strong>Technical Data Sheets (TDS):</strong> Chemical composition and properties</li>
+                        <li><strong>Safety Data Sheets (SDS):</strong> Safety, handling, and hazard information</li>
+                    </ul>
+                    
+                    <h4 style="margin-top: 1.5rem;">IHC Approval Process</h4>
+                    <ol style="padding-left: 1.5rem;">
+                        <li>Procurement requests approval for new non-certified ingredient</li>
+                        <li>Procurement compiles complete dossier from supplier</li>
+                        <li>IHC reviews dossier for completeness and Halal suitability</li>
+                        <li>If approved: Add to master ingredient list and file dossier</li>
+                        <li>If rejected: Request additional documentation or find alternative supplier</li>
+                        <li>Chairman signs off on approval before first purchase</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 7: Taiwan THIDA -->
+    <section>
+        <div class="container">
+            <h2 class="section-title">🇹🇼 Strategic Advantage - Taiwan THIDA Certification</h2>
+            <p class="section-subtitle">Competitive advantage for Taiwan-based sourcing</p>
+            
+            <div class="content-card">
+                <div class="highlight-box">
+                    <h4>✨ The THIDA Advantage</h4>
+                    <p><strong>Taiwan Halal Integrity Development Association (THIDA) is officially recognized by JAKIM as a Foreign Halal Certification Body (FHCB).</strong></p>
+                    <p style="margin-top: 0.8rem;">This provides a direct, reliable pathway for compliance. THIDA certificates are accepted by JAKIM for Malaysian import, dramatically simplifying the documentation burden for Taiwan suppliers.</p>
+                </div>
+                
+                <h3 style="margin-top: 2rem;">Why This Matters for HH Herb & Health</h3>
+                <ul>
+                    <li><strong>Simplified Documentation:</strong> No need to compile extensive dossiers for Taiwan ingredients—valid THIDA certificate is sufficient</li>
+                    <li><strong>Lower Risk:</strong> JAKIM trusts THIDA's certification process, reducing audit scrutiny</li>
+                    <li><strong>Faster Onboarding:</strong> Taiwan suppliers with THIDA certification can be approved quickly</li>
+                    <li><strong>Cost Savings:</strong> Avoid extensive technical documentation and laboratory testing</li>
+                    <li><strong>Competitive Edge:</strong> Leverage Taiwan's herb and health ingredient expertise with Halal compliance</li>
+                </ul>
+                
+                <h3 style="margin-top: 2rem;">Required Documentation from Taiwan Suppliers</h3>
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Document</th>
+                            <th>Purpose</th>
+                            <th>Verification Point</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Valid THIDA Halal Certificate</strong></td>
+                            <td>Proves ingredient is Halal-certified</td>
+                            <td>Check expiry date, ensure current</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Certificate Scope Verification</strong></td>
+                            <td>Confirms specific ingredient is covered</td>
+                            <td>Ingredient name must match purchase order exactly</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Traceability Documents</strong></td>
+                            <td>Link purchased lot to certified production</td>
+                            <td>Batch numbers, production dates, lot codes</td>
+                        </tr>
+                        <tr>
+                            <td><strong>JAKIM Recognition Verification</strong></td>
+                            <td>Confirm THIDA remains on recognized list</td>
+                            <td>Check JAKIM Halal Hub portal quarterly</td>
+                        </tr>
+                    </tbody>
+                </table>
+                
+                <div class="warning-box" style="margin-top: 2rem;">
+                    <h4>⚠️ Critical: Always Verify Current Recognition Status</h4>
+                    <p>The list of JAKIM-recognized Foreign Halal Certification Bodies is subject to periodic review and can change. The IHC must verify THIDA (or any other Taiwan certification body) remains on JAKIM's official recognized list before onboarding new suppliers.</p>
+                    <p style="margin-top: 0.5rem;"><strong>Verification Source:</strong> JAKIM Halal Hub portal → List of Recognized FHCBs</p>
+                </div>
+                
+                <h3 style="margin-top: 2rem;">Action Items for Procurement Team</h3>
+                <ol style="padding-left: 1.5rem;">
+                    <li><strong>Prioritize THIDA-certified suppliers</strong> when sourcing ingredients from Taiwan</li>
+                    <li><strong>Request THIDA certification</strong> from current Taiwan suppliers who aren't yet certified</li>
+                    <li><strong>Build relationships</strong> with THIDA-certified herb and botanical ingredient suppliers</li>
+                    <li><strong>Verify recognition status</strong> on JAKIM portal before first purchase and quarterly thereafter</li>
+                    <li><strong>Maintain certificate database</strong> with expiry tracking for all Taiwan suppliers</li>
+                </ol>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 8: Packaging -->
+    <section>
+        <div class="container">
+            <h2 class="section-title">Packaging Materials - Extending Halal Integrity</h2>
+            <p class="section-subtitle">Requirements for primary packaging and labeling compliance</p>
+            
+            <div class="content-card">
+                <h3>Why Packaging Matters for Halal</h3>
+                <p>Halal integrity extends to ALL primary packaging materials that come into direct contact with the product. Packaging must be clean, safe, and free from haram or najis substances.</p>
+                
+                <h3 style="margin-top: 2rem;">❌ Prohibited Packaging Components</h3>
+                <ul>
+                    <li><strong>Plastic Additives:</strong> Stearates (lubricants) derived from pork or non-Halal animal fat</li>
+                    <li><strong>Inks and Coatings:</strong> Containing non-Halal glycerin or impermissible alcohols</li>
+                    <li><strong>Adhesives:</strong> Animal-derived adhesives from non-Halal sources</li>
+                    <li><strong>Contaminated Recycled Materials:</strong> Recycled plastics from Haram source streams</li>
+                </ul>
+                
+                <div class="highlight-box" style="margin-top: 1.5rem;">
+                    <h4>ℹ️ Industrial Alcohols in Inks</h4>
+                    <p>Industrial-grade alcohols (ethanol, isopropyl alcohol) are commonly used as solvents in printing inks. These are permissible for cosmetic packaging <strong>provided they evaporate completely from the final packaging material</strong> before product filling.</p>
+                </div>
+                
+                <h3 style="margin-top: 2rem;">Packaging Supplier Due Diligence</h3>
+                <p>Apply the same verification rigor to packaging suppliers as ingredient suppliers:</p>
+                <ul>
+                    <li><strong>Option 1:</strong> Obtain valid Halal certificate for packaging material</li>
+                    <li><strong>Option 2:</strong> Compile specification dossier with formal declaration of Halal conformity, including:
+                        <ul style="margin-left: 1.5rem; margin-top: 0.5rem;">
+                            <li>Complete material composition breakdown</li>
+                            <li>Source of all additives (stearates, plasticizers, etc.)</li>
+                            <li>Ink and coating specifications</li>
+                            <li>Confirmation of complete alcohol evaporation (if used)</li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+            
+            <div class="content-card">
+                <h3>Official Halal Malaysia Logo Requirements</h3>
+                <p>The Halal Malaysia logo is a legally protected mark with strict usage guidelines (MPPHM 2020).</p>
+                
+                <h4 style="margin-top: 1.5rem;">Authentic Logo Features</h4>
+                <ul>
+                    <li>Eight-cusp star at center of two circles</li>
+                    <li>Arabic word 'Halal' (حلال) inside the star</li>
+                    <li>Word 'HALAL' in Roman letters below Arabic script</li>
+                    <li>Word 'MALAYSIA' in Roman and Arabic (ماليزيا) in outer circle</li>
+                    <li>Two small five-cusp stars separating Roman and Arabic 'MALAYSIA' text</li>
+                </ul>
+                
+                <div class="warning-box" style="margin-top: 1.5rem;">
+                    <h4>⚠️ MANDATORY: Malaysian Standard (MS) Reference Number</h4>
+                    <p><strong>Critical Requirement (MPPHM 2020):</strong> The Halal Malaysia logo must be accompanied by the relevant Malaysian Standard reference number WITHOUT the year of publication.</p>
+                    <p style="margin-top: 0.8rem;"><strong>For HH Herb & Health Products:</strong></p>
+                    <ul style="margin-top: 0.5rem;">
+                        <li><strong>Cosmetics & Personal Care:</strong> Display "MS 2200" with the logo</li>
+                        <li><strong>Health Supplements (if applicable):</strong> Verify correct MS number for category</li>
+                    </ul>
+                    <p style="margin-top: 0.8rem;"><em>This creates a visible link between the product and the specific technical/Shariah standard it was audited against, enhancing transparency and regulatory enforcement.</em></p>
+                </div>
+                
+                <h4 style="margin-top: 2rem;">Logo Usage Prohibitions</h4>
+                <ul>
+                    <li>Must not be used in any misleading manner</li>
+                    <li>Cannot be associated with non-Islamic religious festivals</li>
+                    <li>Cannot contradict Shariah principles</li>
+                    <li>Unauthorized modification of logo design is prohibited</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 9: Logistics -->
+    <section id="logistics">
+        <div class="container">
+            <h2 class="section-title">Halal Logistics & Warehousing - MS 2400 Standards</h2>
+            <p class="section-subtitle">Maintaining integrity throughout the supply chain</p>
+            
+            <div class="content-card">
+                <h3>Why MS 2400 Matters</h3>
+                <p>Halal integrity doesn't end when the product leaves the factory. The Malaysian Standard MS 2400 series formalizes supply chain management requirements, transforming "preventing contamination" into a concrete, auditable system. This has significant implications for selecting and managing third-party logistics (3PL) providers.</p>
+            </div>
+            
+            <div class="collapsible-section">
+                <div class="collapsible-header" onclick="toggleSection(this)">
+                    <h3 class="collapsible-title">MS 2400-1: Halal Transportation Requirements</h3>
+                    <span class="collapsible-toggle">+</span>
+                </div>
+                <div class="collapsible-content">
+                    <h4>Core Principle: Prevent Cross-Contamination in Transit</h4>
+                    
+                    <h4 style="margin-top: 1.5rem;">Transportation Requirements</h4>
+                    <ul>
+                        <li><strong>Dedicated Vehicles:</strong> Transportation vehicles must be either:
+                            <ul style="margin-left: 1.5rem; margin-top: 0.5rem;">
+                                <li>Exclusively dedicated to Halal products, OR</li>
+                                <li>Thoroughly cleaned before carrying Halal goods (if used for mixed loads)</li>
+                            </ul>
+                        </li>
+                        <li><strong>No Commingling:</strong> Never mix Halal and non-Halal products in a single transit journey</li>
+                        <li><strong>Sertu Protocol:</strong> If vehicle transported severe impurities (najis mughallazah - pork/dog derivatives), it must undergo ritual cleansing before transporting Halal goods</li>
+                    </ul>
+                    
+                    <h4 style="margin-top: 1.5rem;">Selecting Transportation Partners</h4>
+                    <div class="highlight-box">
+                        <h4>✅ Preferred: MS 2400-1 Certified Logistics Providers</h4>
+                        <p>Prioritize 3PL partners who hold MS 2400-1 certification. This ensures their entire transportation system is designed for Halal compliance.</p>
+                    </div>
+                    
+                    <p style="margin-top: 1rem;"><strong>If using non-certified transportation:</strong></p>
+                    <ul>
+                        <li>Request dedicated vehicles for Halal loads</li>
+                        <li>Obtain written confirmation of cleaning procedures</li>
+                        <li>Require driver training on Halal handling requirements</li>
+                        <li>Conduct periodic audits of transportation practices</li>
+                    </ul>
+                    
+                    <h4 style="margin-top: 1.5rem;">Documentation Requirements</h4>
+                    <ul>
+                        <li>Delivery notes must clearly identify loads as "Halal"</li>
+                        <li>Vehicle cleaning logs (if shared use)</li>
+                        <li>Driver acknowledgment of Halal handling procedures</li>
+                        <li>Temperature control records (for temperature-sensitive products)</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="collapsible-section">
+                <div class="collapsible-header" onclick="toggleSection(this)">
+                    <h3 class="collapsible-title">MS 2400-2: Halal Warehousing Requirements</h3>
+                    <span class="collapsible-toggle">+</span>
+                </div>
+                <div class="collapsible-content">
+                    <h4>1. Segregation Strategies in Shared Facilities</h4>
+                    <p>Strict segregation is the cornerstone of Halal warehousing, especially where both Halal and non-Halal goods are stored.</p>
+                    
+                    <ul style="margin-top: 1rem;">
+                        <li><strong>Dedicated Zones:</strong> Halal products stored in clearly marked, dedicated areas with appropriate signage</li>
+                        <li><strong>Physical Separation:</strong> Effective barriers between Halal and non-Halal:
+                            <ul style="margin-left: 1.5rem; margin-top: 0.5rem;">
+                                <li>Separate rooms (ideal)</li>
+                                <li>Partitioned areas with permanent barriers</li>
+                                <li>Sufficient empty space to prevent contact</li>
+                            </ul>
+                        </li>
+                        <li><strong>Risk-Based Zoning System:</strong>
+                            <ul style="margin-left: 1.5rem; margin-top: 0.5rem;">
+                                <li><strong>Green Zone:</strong> Low risk, Halal-only storage (standard controls)</li>
+                                <li><strong>Yellow Zone:</strong> Moderate risk, potential proximity issues (enhanced monitoring)</li>
+                                <li><strong>Red Zone:</strong> High risk, adjacent to non-Halal goods (strictest controls, permanent barriers required)</li>
+                            </ul>
+                        </li>
+                    </ul>
+                    
+                    <h4 style="margin-top: 2rem;">2. Equipment Management</h4>
+                    <p>All handling equipment must prevent contamination:</p>
+                    <ul>
+                        <li><strong>Forklifts, pallets, trolleys:</strong> Either dedicated to Halal use OR thoroughly cleaned before handling Halal goods</li>
+                        <li><strong>Cleaning logs:</strong> Maintain documentation of equipment cleaning (date, equipment ID, person responsible)</li>
+                        <li><strong>Sertu protocol:</strong> If equipment contacted najis mughallazah:
+                            <ul style="margin-left: 1.5rem; margin-top: 0.5rem;">
+                                <li>1 wash with soil-mixed water</li>
+                                <li>6 washes with clean, flowing water</li>
+                                <li>Document sertu completion before returning to Halal use</li>
+                            </ul>
+                        </li>
+                    </ul>
+                    
+                    <h4 style="margin-top: 2rem;">3. Traceability and Control Systems</h4>
+                    <ul>
+                        <li><strong>Tracking Systems:</strong> Implement technology to monitor Halal product location:
+                            <ul style="margin-left: 1.5rem; margin-top: 0.5rem;">
+                                <li>RFID tags for real-time tracking</li>
+                                <li>Barcode scanning at receiving/dispatch</li>
+                                <li>Warehouse Management System (WMS) with Halal flagging</li>
+                                <li>Blockchain for enhanced auditability (optional)</li>
+                            </ul>
+                        </li>
+                        <li><strong>Access Control:</strong> Limit warehouse access to trained personnel only</li>
+                        <li><strong>Visual Management:</strong> Clear signage, color-coded zones, floor markings</li>
+                    </ul>
+                    
+                    <h4 style="margin-top: 2rem;">4. Personnel Training</h4>
+                    <p>All warehouse staff involved in handling Halal products must receive training on:</p>
+                    <ul>
+                        <li>Basic Halal principles and the importance of integrity</li>
+                        <li>Hygiene standards and personal cleanliness</li>
+                        <li>Specific SOPs for segregation, cleaning, and handling</li>
+                        <li>How to identify and report potential contamination incidents</li>
+                        <li>Emergency procedures if contamination occurs</li>
+                    </ul>
+                    
+                    <div class="highlight-box" style="margin-top: 1.5rem;">
+                        <h4>📋 Monthly Warehouse Audit Checklist</h4>
+                        <ul>
+                            <li>Verify physical segregation maintained (no Halal/non-Halal mixing)</li>
+                            <li>Check all Halal zones have current signage</li>
+                            <li>Review equipment cleaning logs for completeness</li>
+                            <li>Confirm FIFO (First In, First Out) being followed</li>
+                            <li>Take photographs as evidence of compliance</li>
+                            <li>Interview staff to verify understanding of procedures</li>
+                            <li>Document findings and corrective actions in IHC meeting</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 10: Ongoing Compliance -->
+    <section id="compliance">
+        <div class="container">
+            <h2 class="section-title">Post-Certification - Ongoing Compliance Obligations</h2>
+            <p class="section-subtitle">Continuous maintenance requirements for certification validity</p>
+            
+            <div class="content-card">
+                <h3>The Continuous Compliance Cycle</h3>
+                <p>Obtaining JAKIM certification is the beginning, not the end. The certificate is valid for 2 years but its status is conditional upon strict adherence to ongoing obligations.</p>
+                
+                <h3 style="margin-top: 2rem;">IHC Ongoing Responsibilities</h3>
+                <ul>
+                    <li><strong>Continuous HCP Monitoring:</strong> Ensure all control measures at Halal Critical Points remain effective</li>
+                    <li><strong>Internal Audits:</strong> Conduct comprehensive internal Halal audits at least once per year to proactively identify non-conformities</li>
+                    <li><strong>IHC Meetings:</strong> Hold formal meetings minimum twice yearly with documented minutes, action items, and follow-up</li>
+                    <li><strong>Record Keeping:</strong> Maintain all Halal-related records for minimum 1 year (longer recommended):
+                        <ul style="margin-left: 1.5rem; margin-top: 0.5rem;">
+                            <li>Raw material receiving logs</li>
+                            <li>Supplier certificate files</li>
+                            <li>Internal audit reports</li>
+                            <li>IHC meeting minutes</li>
+                            <li>Training records and attendance sheets</li>
+                            <li>Equipment cleaning logs</li>
+                        </ul>
+                    </li>
+                    <li><strong>Staff Training:</strong> Provide regular refresher training:
+                        <ul style="margin-left: 1.5rem; margin-top: 0.5rem;">
+                            <li>Halal awareness for all new staff (within 3 months of hiring)</li>
+                            <li>Halal competency training for IHC members (every 3 years)</li>
+                            <li>Document all training sessions with signed attendance sheets</li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+            
+            <div class="content-card">
+                <h3>Change Management Protocol</h3>
+                
+                <div class="warning-box">
+                    <h4>🚨 CRITICAL: Unauthorized Changes = Immediate Suspension Risk</h4>
+                    <p><strong>ANY change to ingredients, suppliers, formulations, or manufacturing processes MUST be reported to JAKIM IN WRITING for approval BEFORE implementation.</strong></p>
+                    <p style="margin-top: 0.8rem;">An unauthorized change is a major non-conformance that can lead to immediate certificate suspension or revocation.</p>
+                </div>
+                
+                <h4 style="margin-top: 1.5rem;">Changes Requiring JAKIM Notification</h4>
+                <ul>
+                    <li>Introduction of new raw materials or ingredients</li>
+                    <li>Change of supplier for existing ingredients</li>
+                    <li>Modification to product formulations</li>
+                    <li>Changes to manufacturing processes or equipment</li>
+                    <li>Facility relocation or expansion</li>
+                    <li>Changes to company name, ownership, or legal structure</li>
+                </ul>
+                
+                <h4 style="margin-top: 1.5rem;">IHC-Managed Change Control Process</h4>
+                <div class="timeline-wrapper">
+                    <div class="timeline-step">
+                        <h4>Step 1: Change Request Initiated</h4>
+                        <p>Any department (R&D, procurement, operations) submits formal change request to IHC with justification.</p>
+                    </div>
+                    
+                    <div class="timeline-step">
+                        <h4>Step 2: Halal Impact Assessment</h4>
+                        <p>IHC evaluates whether change affects Halal status. Questions to ask: Does it introduce new materials? Change HCPs? Require new supplier verification?</p>
+                    </div>
+                    
+                    <div class="timeline-step">
+                        <h4>Step 3: Due Diligence (if applicable)</h4>
+                        <p>If new ingredient/supplier: Collect Halal certificate or compile non-certified dossier. Verify JAKIM recognition status.</p>
+                    </div>
+                    
+                    <div class="timeline-step">
+                        <h4>Step 4: IHC Approval</h4>
+                        <p>IHC Chairman reviews assessment and due diligence. If approved, signs off on change and prepares JAKIM notification.</p>
+                    </div>
+                    
+                    <div class="timeline-step">
+                        <h4>Step 5: JAKIM Notification & Approval</h4>
+                        <p>Halal Executive submits formal notification to JAKIM via MYeHALAL portal with supporting documents. Wait for JAKIM approval.</p>
+                    </div>
+                    
+                    <div class="timeline-step">
+                        <h4>Step 6: Implementation</h4>
+                        <p>ONLY after JAKIM approval received, implement the change. Update HAS documentation and train relevant staff.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="content-card">
+                <h3>Preparing for JAKIM Surveillance Audits</h3>
+                <p>JAKIM may conduct unannounced surveillance audits at any time during the certificate validity period. Preparation should be continuous, not reactive.</p>
+                
+                <h4 style="margin-top: 1.5rem;">Audit Readiness Best Practices</h4>
+                <ul>
+                    <li>Maintain a current "Halal File" with all required documentation ready for immediate inspection</li>
+                    <li>Conduct monthly self-audits using JAKIM's checklist</li>
+                    <li>Keep certificate tracking system updated with no expired supplier certificates</li>
+                    <li>Ensure all staff can articulate their role in maintaining Halal integrity</li>
+                    <li>Practice mock audits quarterly with cross-functional team</li>
+                    <li>Photograph warehouse segregation monthly as compliance evidence</li>
+                    <li>Maintain pristine cleanliness and organization standards daily</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 11: Common Non-Conformities -->
+    <section>
+        <div class="container">
+            <h2 class="section-title">Common Audit Non-Conformities & Prevention</h2>
+            <p class="section-subtitle">Proactively avoid common failures</p>
+            
+            <div class="content-card">
+                <p>Learning from common mistakes can prevent costly audit failures. The following table outlines frequent non-conformities found during JAKIM audits and corresponding preventative actions the IHC should implement.</p>
+                
+                <table class="data-table" style="margin-top: 2rem;">
+                    <thead>
+                        <tr>
+                            <th>Audit Area</th>
+                            <th>Common Non-Conformity</th>
+                            <th>Preventative Action (IHC Responsibility)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Raw Materials</strong></td>
+                            <td>Supplier Halal certificate expired, invalid, or scope doesn't cover purchased ingredient</td>
+                            <td>Implement digital certificate tracking system with automated 6-month expiry alerts. Verify certificate scope during supplier onboarding and with every new ingredient.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Documentation</strong></td>
+                            <td>Incomplete dossier for non-certified ingredient; missing flowcharts or source declarations</td>
+                            <td>Create standardized "Non-Certified Ingredient Dossier" template that must be fully completed and IHC-approved before any procurement is allowed.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>IHC Governance</strong></td>
+                            <td>IHC meeting minutes not recorded or lack detail on decisions and corrective actions</td>
+                            <td>Use standardized meeting agenda and minutes template. Ensure all action items assigned to specific owner with deadline. Review progress at every meeting.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Production</strong></td>
+                            <td>Shared equipment used without documented cleaning procedure or evidence of cleaning completed</td>
+                            <td>Maintain dedicated cleaning log for each piece of shared equipment. Require supervisor sign-off after each cleaning and before start of Halal production run.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Warehousing</strong></td>
+                            <td>Improper segregation of Halal and non-Halal goods in storage; lack of clear signage</td>
+                            <td>Conduct and document monthly spot-checks of warehouse, including photographic evidence of proper segregation and signage. Address issues immediately.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Personnel</strong></td>
+                            <td>Staff unable to explain their roles in maintaining Halal integrity or unaware of HCPs</td>
+                            <td>Mandate annual, role-based refresher training on HAS and specific HCPs. Maintain signed attendance sheets and training materials for audit review.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Change Control</strong></td>
+                            <td>Unapproved change made to raw material supplier or product formulation</td>
+                            <td>Integrate mandatory "Halal Impact Assessment" (signed by IHC Chairman) into company's official Change Control SOP. No change can be implemented without this approval.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 12: Renewal -->
+    <section>
+        <div class="container">
+            <h2 class="section-title">Certificate Renewal Process (MYeHALAL Portal)</h2>
+            <p class="section-subtitle">Step-by-step guidance for 2-year renewal</p>
+            
+            <div class="content-card">
+                <div class="warning-box">
+                    <h4>⏰ Critical Timeline</h4>
+                    <p><strong>Certificate valid for 2 years. Renewal application MUST be submitted at least 3 months before expiry date to ensure continuous certification.</strong></p>
+                    <p style="margin-top: 0.5rem;">Set calendar reminders at 6 months and 3 months before expiry.</p>
+                </div>
+                
+                <h3 style="margin-top: 2rem;">6-Step Renewal Process</h3>
+                
+                <div class="timeline-wrapper">
+                    <div class="timeline-step">
+                        <h4>Step 1: Online Application</h4>
+                        <p><strong>Platform:</strong> MYeHALAL portal (accessed via www.halal.gov.my)</p>
+                        <p><strong>Who:</strong> Halal Executive completes renewal form</p>
+                        <p><strong>When:</strong> 3+ months before current certificate expires</p>
+                    </div>
+                    
+                    <div class="timeline-step">
+                        <h4>Step 2: Documentation Upload</h4>
+                        <p><strong>Required documents (all updated to current status):</strong></p>
+                        <ul style="padding-left: 1.5rem; margin-top: 0.5rem;">
+                            <li>All current supplier Halal certificates</li>
+                            <li>Updated master ingredient list</li>
+                            <li>Recent IHC meeting minutes (past 2 years)</li>
+                            <li>Internal audit reports (past 2 years)</li>
+                            <li>Staff training records</li>
+                            <li>Any approved change notifications</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="timeline-step">
+                        <h4>Step 3: Fee Payment</h4>
+                        <p><strong>Amount:</strong> RM 100 - 700 (varies by company size)</p>
+                        <ul style="padding-left: 1.5rem; margin-top: 0.5rem;">
+                            <li>Micro: RM 100</li>
+                            <li>Small/Medium: RM 400</li>
+                            <li>Large/Multinational: RM 700</li>
+                        </ul>
+                        <p><strong>Deadline:</strong> Payment due within 14 working days of charge letter issuance</p>
+                    </div>
+                    
+                    <div class="timeline-step">
+                        <h4>Step 4: Renewal Audit</h4>
+                        <p><strong>Who:</strong> JAKIM or State Islamic Religious Department (JAIN) auditors</p>
+                        <p><strong>What:</strong> On-site verification audit to confirm continued compliance with all requirements</p>
+                        <p><strong>Scope:</strong> Review of HAS, facility inspection, personnel interviews, documentation review</p>
+                    </div>
+                    
+                    <div class="timeline-step">
+                        <h4>Step 5: Panel Review</h4>
+                        <p><strong>Who:</strong> Halal Certification Panel</p>
+                        <p><strong>What:</strong> Reviews audit report and makes final approval decision</p>
+                        <p><strong>Outcome:</strong> Approval, conditional approval (with corrective actions), or rejection</p>
+                    </div>
+                    
+                    <div class="timeline-step">
+                        <h4>Step 6: Certificate Issuance</h4>
+                        <p><strong>Timeline:</strong> Target 30 working days from payment confirmation (if no major issues)</p>
+                        <p><strong>Validity:</strong> New certificate valid for another 2 years from date of issuance</p>
+                        <p><strong>Next Steps:</strong> Display original certificate at premises, update packaging if needed</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 13: Documentation -->
+    <section>
+        <div class="container">
+            <h2 class="section-title">Documentation & Traceability - The Halal File</h2>
+            <p class="section-subtitle">Core audit-ready documentation system</p>
+            
+            <div class="content-card">
+                <h3>The Mandatory "Halal File"</h3>
+                <p>Comprehensive and meticulous documentation serves as auditable evidence that the HAS is functioning as designed. The IHC must maintain a dedicated "Halal File" that's readily available for inspection.</p>
+                
+                <h3 style="margin-top: 2rem;">Required Contents</h3>
+                <ul>
+                    <li><strong>Supplier Documentation:</strong>
+                        <ul style="margin-left: 1.5rem; margin-top: 0.5rem;">
+                            <li>All current supplier Halal certificates (organized by ingredient)</li>
+                            <li>Product specification sheets for all materials</li>
+                            <li>Non-certified ingredient dossiers (composition, flow charts, declarations)</li>
+                        </ul>
+                    </li>
+                    <li><strong>Process Documentation:</strong>
+                        <ul style="margin-left: 1.5rem; margin-top: 0.5rem;">
+                            <li>Manufacturing process flowcharts (verified against actual operations)</li>
+                            <li>HCP identification documents with control measures</li>
+                            <li>Standard Operating Procedures (SOPs) for all Halal-critical activities</li>
+                        </ul>
+                    </li>
+                    <li><strong>Quality & Audit Records:</strong>
+                        <ul style="margin-left: 1.5rem; margin-top: 0.5rem;">
+                            <li>Internal Halal audit reports (minimum annual)</li>
+                            <li>Corrective action records and closure evidence</li>
+                            <li>Raw material receiving and verification logs</li>
+                            <li>Equipment cleaning logs (if shared equipment)</li>
+                        </ul>
+                    </li>
+                    <li><strong>Governance Records:</strong>
+                        <ul style="margin-left: 1.5rem; margin-top: 0.5rem;">
+                            <li>All IHC meeting minutes (minimum twice yearly)</li>
+                            <li>IHC member appointment letters and qualifications</li>
+                            <li>Change management approvals (Halal Impact Assessments)</li>
+                        </ul>
+                    </li>
+                    <li><strong>Training Records:</strong>
+                        <ul style="margin-left: 1.5rem; margin-top: 0.5rem;">
+                            <li>Halal awareness training attendance sheets and materials</li>
+                            <li>Halal competency training certificates (IHC members)</li>
+                            <li>Role-specific training documentation</li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+            
+            <div class="content-card">
+                <h3>Traceability System Requirements</h3>
+                <p>A robust traceability system enables tracking of every ingredient through the production process in both directions.</p>
+                
+                <h4 style="margin-top: 1.5rem;">Forward Traceability (Ingredient → Product)</h4>
+                <p>Track each ingredient from its source supplier to the specific batch of finished product it was used in.</p>
+                <p><strong>Minimum requirements:</strong></p>
+                <ul>
+                    <li>Ingredient receiving records with supplier batch numbers</li>
+                    <li>Production batch records showing ingredients used</li>
+                    <li>Link between ingredient lot and finished product batch</li>
+                </ul>
+                
+                <h4 style="margin-top: 1.5rem;">Backward Traceability (Product → Ingredient)</h4>
+                <p>Track a finished product batch back to all source ingredients and their suppliers.</p>
+                <p><strong>Minimum requirements:</strong></p>
+                <ul>
+                    <li>Finished product batch records</li>
+                    <li>Production records identifying ingredient lots used</li>
+                    <li>Supplier and certificate information for each ingredient lot</li>
+                </ul>
+                
+                <div class="highlight-box" style="margin-top: 1.5rem;">
+                    <h4>💡 Technology Recommendations</h4>
+                    <p><strong>Digital systems significantly improve traceability accuracy and efficiency:</strong></p>
+                    <ul>
+                        <li><strong>ERP Integration:</strong> Link procurement, production, and inventory systems</li>
+                        <li><strong>Barcode Scanning:</strong> Automatic capture of batch numbers at receiving and production</li>
+                        <li><strong>RFID Tags:</strong> Real-time tracking of ingredient and product movement</li>
+                        <li><strong>Blockchain (Advanced):</strong> Immutable audit trail for premium products</li>
+                    </ul>
+                </div>
+                
+                <h4 style="margin-top: 2rem;">Why Traceability Matters</h4>
+                <ul>
+                    <li><strong>Rapid Recall:</strong> If Halal non-conformance discovered, quickly identify affected batches and remove from market</li>
+                    <li><strong>Root Cause Analysis:</strong> Trace contamination back to specific supplier or process stage</li>
+                    <li><strong>Audit Evidence:</strong> Demonstrate robust control system to JAKIM auditors</li>
+                    <li><strong>Consumer Protection:</strong> Protect brand reputation and consumer trust</li>
+                </ul>
+                
+                <h4 style="margin-top: 2rem;">Record Retention</h4>
+                <p><strong>Minimum:</strong> Maintain all records for at least 1 year</p>
+                <p><strong>Recommended:</strong> Retain for 2-3 years (full certificate lifecycle)</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 14: Action Plan -->
+    <section id="action-plan">
+        <div class="container">
+            <h2 class="section-title">Immediate Action Plan for HH Herb & Health</h2>
+            <p class="section-subtitle">Structured 14-week implementation roadmap</p>
+            
+            <div class="action-grid">
+                <div class="action-card">
+                    <h4>📅 Phase 1: Governance (Week 1-2)</h4>
+                    <ol>
+                        <li>Audit current IHC composition - ensure all 4 roles filled with qualified personnel</li>
+                        <li>If gaps exist: Initiate recruitment for Halal Executive or other missing roles</li>
+                        <li>Schedule first formal IHC meeting with standardized agenda template</li>
+                        <li>Assign Halal Executive as single point of contact with JAKIM</li>
+                        <li>Establish IHC meeting calendar (minimum twice yearly)</li>
+                    </ol>
+                </div>
+                
+                <div class="action-card">
+                    <h4>📅 Phase 2: Sourcing Audit (Week 3-6)</h4>
+                    <ol>
+                        <li>Create comprehensive master ingredient list for all products</li>
+                        <li>Collect all supplier Halal certificates and verify:
+                            <ul style="margin-left: 1rem; margin-top: 0.3rem;">
+                                <li>Current validity (not expired)</li>
+                                <li>Certificate scope covers exact ingredient</li>
+                                <li>Issuing body is JAKIM-recognized</li>
+                            </ul>
+                        </li>
+                        <li>For Taiwan suppliers: Verify THIDA certification or initiate request</li>
+                        <li>For non-certified ingredients: Begin compiling comprehensive dossiers</li>
+                        <li>Implement digital certificate tracking system with expiry alerts</li>
+                    </ol>
+                </div>
+                
+                <div class="action-card">
+                    <h4>📅 Phase 3: Operations Mapping (Week 7-10)</h4>
+                    <ol>
+                        <li>Create detailed process flowcharts for all operations (receiving → production → packaging → storage → dispatch)</li>
+                        <li>IHC conducts physical site verification walk-throughs</li>
+                        <li>Systematically identify and document all Halal Critical Points</li>
+                        <li>For each HCP: Define control measures, monitoring procedures, corrective actions</li>
+                        <li>Create/update equipment cleaning logs (if shared equipment)</li>
+                        <li>Document sertu protocol and train relevant staff</li>
+                    </ol>
+                </div>
+                
+                <div class="action-card">
+                    <h4>📅 Phase 4: Supply Chain Compliance (Week 11-14)</h4>
+                    <ol>
+                        <li>Audit all packaging material suppliers:
+                            <ul style="margin-left: 1rem; margin-top: 0.3rem;">
+                                <li>Obtain Halal declarations or certificates</li>
+                                <li>Verify ingredient composition (no Haram additives)</li>
+                            </ul>
+                        </li>
+                        <li>Verify Halal logo format on all product labels (includes MS 2200 number)</li>
+                        <li>Audit logistics partners for MS 2400 compliance</li>
+                        <li>Implement warehouse segregation with clear signage</li>
+                        <li>Train all warehouse and logistics staff on Halal handling requirements</li>
+                        <li>Set up monthly warehouse spot-check system</li>
+                    </ol>
+                </div>
+            </div>
+            
+            <div class="content-card" style="margin-top: 2rem;">
+                <h3>Phase 5: Continuous Improvement (Ongoing)</h3>
+                <ul>
+                    <li><strong>Quarterly:</strong> Conduct internal Halal audits (minimum annually, but quarterly recommended initially)</li>
+                    <li><strong>Bi-annually:</strong> Hold formal IHC meetings with documented minutes</li>
+                    <li><strong>Annually:</strong> Provide role-based refresher training to all staff</li>
+                    <li><strong>Every 3 Months Before Expiry:</strong> Initiate certificate renewal application via MYeHALAL</li>
+                    <li><strong>Every 6 Months:</strong> Review and update certificate tracking system</li>
+                    <li><strong>Continuously:</strong> Monitor HCPs, maintain documentation, prepare for surveillance audits</li>
+                </ul>
+                
+                <div class="highlight-box" style="margin-top: 1.5rem;">
+                    <h4>🎯 Success Metrics</h4>
+                    <p><strong>Measure implementation progress:</strong></p>
+                    <ul>
+                        <li>✅ 100% of ingredients have valid Halal verification</li>
+                        <li>✅ 0 expired supplier certificates in active use</li>
+                        <li>✅ IHC meetings held on schedule with action items tracked</li>
+                        <li>✅ All warehouse zones properly segregated and labeled</li>
+                        <li>✅ 100% of staff can explain their role in Halal integrity</li>
+                        <li>✅ Internal audits completed with findings closed out</li>
+                        <li>✅ Certificate renewed before expiry with no lapses</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 15: Resources -->
+    <section>
+        <div class="container">
+            <h2 class="section-title">Key Resources & Downloads</h2>
+            <p class="section-subtitle">Essential tools and references for compliance</p>
+            
+            <div class="content-card">
+                <h3>📥 Downloadable Templates</h3>
+                <div class="resource-grid">
+                    <div class="resource-item">
+                        <a href="#" onclick="return false;">IHC Meeting Minutes Template</a>
+                    </div>
+                    <div class="resource-item">
+                        <a href="#" onclick="return false;">Non-Certified Ingredient Dossier</a>
+                    </div>
+                    <div class="resource-item">
+                        <a href="#" onclick="return false;">HCP Identification Worksheet</a>
+                    </div>
+                    <div class="resource-item">
+                        <a href="#" onclick="return false;">Equipment Cleaning Log</a>
+                    </div>
+                    <div class="resource-item">
+                        <a href="#" onclick="return false;">Change Management Form</a>
+                    </div>
+                    <div class="resource-item">
+                        <a href="#" onclick="return false;">Warehouse Audit Checklist</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="content-card" style="margin-top: 2rem;">
+                <h3>🔗 Official Resources</h3>
+                <ul>
+                    <li><strong>JAKIM Halal Hub Portal:</strong> <a href="https://www.halal.gov.my" target="_blank" rel="noopener noreferrer">www.halal.gov.my</a> - Verify supplier certificates and check recognized FHCBs</li>
+                    <li><strong>MYeHALAL Portal:</strong> Online system for certification applications and renewals</li>
+                    <li><strong>Verify Halal Mobile App:</strong> Quick barcode scanning for product verification (iOS/Android)</li>
+                    <li><strong>List of JAKIM-Recognized FHCBs:</strong> Updated regularly on Halal Hub portal</li>
+                    <li><strong>Malaysian Standards:</strong> MS 2400 series documentation for logistics and warehousing</li>
+                    <li><strong>THIDA (Taiwan):</strong> Taiwan Halal Integrity Development Association - recognized FHCB</li>
+                </ul>
+            </div>
+            
+            <div class="content-card" style="margin-top: 2rem;">
+                <h3>📞 Support Contacts</h3>
+                <ul>
+                    <li><strong>JAKIM Halal Division:</strong> For certification inquiries and guidance</li>
+                    <li><strong>Halal Consultant:</strong> Engage professional advisory services for implementation support</li>
+                    <li><strong>Industry Associations:</strong> Connect with other certified companies for best practice sharing</li>
+                </ul>
+                
+                <div class="highlight-box" style="margin-top: 1.5rem;">
+                    <h4>💼 Recommended: Engage Halal Consultancy</h4>
+                    <p><strong>Professional guidance provides significant ROI through:</strong></p>
+                    <ul>
+                        <li>Expert HAS development and documentation</li>
+                        <li>Pre-audit inspections to identify and fix issues before JAKIM visit</li>
+                        <li>Accelerated timeline leveraging consultant experience</li>
+                        <li>Higher first-time approval rate</li>
+                        <li>Risk mitigation and compliance assurance</li>
+                    </ul>
+                    <p style="margin-top: 0.8rem;"><strong>Investment:</strong> RM 80,000 - 120,000 for comprehensive package<br>
+                    <em>While significant, this prevents far greater costs of failed audits, rejected applications, and delayed market entry.</em></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <section style="background: linear-gradient(135deg, rgba(168, 216, 234, 0.1), rgba(197, 180, 227, 0.1)); padding: 3rem 0; text-align: center;">
+        <div class="container">
+            <h2 class="section-title">Ready to Strengthen Your Halal Compliance?</h2>
+            <p style="color: var(--text-secondary); font-size: 1.1rem; margin-bottom: 2rem; max-width: 600px; margin-left: auto; margin-right: auto;">
+                This guide provides the operational framework. Success requires commitment, systems, and continuous vigilance.
+            </p>
+            <a href="#action-plan" class="cta-button">📋 Review Action Plan</a>
+            
+            <div style="margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--border-light);">
+                <p style="color: var(--text-light); font-size: 0.9rem;">
+                    © 2024 HH Herb & Health Halal Compliance Guide | For Internal Use Only
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // Toggle collapsible sections
+        function toggleSection(header) {
+            const content = header.nextElementSibling;
+            const toggle = header.querySelector('.collapsible-toggle');
+            
+            if (content.classList.contains('active')) {
+                content.classList.remove('active');
+                toggle.textContent = '+';
+            } else {
+                content.classList.add('active');
+                toggle.textContent = '−';
+            }
+        }
+        
+        // Smooth scroll for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    const navHeight = document.getElementById('navbar').offsetHeight;
+                    const targetPosition = target.offsetTop - navHeight - 20;
+                    window.scrollTo({
+                        top: targetPosition,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Navbar scroll effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+        
+        // Prevent default on placeholder download links
+        document.querySelectorAll('.resource-item a').forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                alert('Template download functionality would be implemented here.\nContact your IT department to set up the document repository.');
+            });
+        });
+    </script>
+</body>
+</html>
